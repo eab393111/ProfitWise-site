@@ -1,172 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ProfitWise</title>
-  <meta name="description" content="ProfitWise helps businesses calculate profit, manage orders, inventory, and reports.">
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #0b0b0c;
-      color: #ffffff;
-      line-height: 1.6;
-    }
-
-    .container {
-      max-width: 900px;
-      margin: auto;
-      padding: 70px 24px;
-    }
-
-    h1 {
-      font-size: 56px;
-      margin-bottom: 10px;
-    }
-
-    h2 {
-      font-size: 30px;
-      margin-top: 50px;
-    }
-
-    p {
-      color: #b8b8bd;
-      font-size: 18px;
-    }
-
-    .hero {
-      padding: 60px 0;
-    }
-
-    .tagline {
-      max-width: 650px;
-      font-size: 22px;
-    }
-
-    .buttons {
-      margin-top: 30px;
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    a.button {
-      text-decoration: none;
-      color: white;
-      border: 1px solid #444;
-      padding: 12px 20px;
-      border-radius: 12px;
-    }
-
-    a.button:hover {
-      background: #1b1b1d;
-    }
-
-    .features {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 16px;
-      margin-top: 25px;
-    }
-
-    .card {
-      border: 1px solid #29292d;
-      background: #121214;
-      border-radius: 16px;
-      padding: 20px;
-    }
-
-    .card h3 {
-      margin-top: 0;
-    }
-
-    footer {
-      border-top: 1px solid #222;
-      margin-top: 70px;
-      padding-top: 25px;
-      color: #777;
-    }
-
-    footer a {
-      color: #aaa;
-      margin-right: 16px;
-      text-decoration: none;
-    }
-
-    @media (max-width: 600px) {
-      h1 {
-        font-size: 42px;
-      }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="ProfitWise is a private business utility for profit calculations, orders, inventory, reports, VAT, currencies, and exports.">
+  <title>ProfitWise — Know your numbers</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="ProfitWise home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>ProfitWise</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a aria-current="page" href="index.html">Overview</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
 
-  <div class="container">
-
-    <section class="hero">
-      <h1>ProfitWise</h1>
-
-      <p class="tagline">
-        A simple business companion for calculating profit,
-        managing orders and inventory, and understanding your numbers.
-      </p>
-
-      <div class="buttons">
-        <a class="button" href="privacy.html">Privacy Policy</a>
-        <a class="button" href="support.html">Support</a>
-        <a class="button" href="terms.html">Terms</a>
+  <main>
+    <section class="hero shell">
+      <div class="eyebrow"><span class="status-dot"></span> Business clarity, built in</div>
+      <h1>Know your numbers.<br><span>Run your business wisely.</span></h1>
+      <p class="hero-copy">ProfitWise brings profit calculations, orders, inventory, reports, VAT, currencies, and exports together in one focused business utility.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="support.html">Explore support</a>
+        <a class="button button-secondary" href="privacy.html">See how privacy works</a>
+      </div>
+      <div class="product-window" aria-label="ProfitWise feature overview">
+        <div class="window-bar"><span></span><span></span><span></span><b>ProfitWise</b></div>
+        <div class="metric-grid">
+          <article class="metric-card accent-card">
+            <p>Net profit</p><strong>Clear</strong><small>Costs, VAT, and margins together</small>
+          </article>
+          <article class="metric-card"><p>Inventory</p><strong>In control</strong><small>Stock states and auditable movements</small></article>
+          <article class="metric-card"><p>Reports</p><strong>Ready</strong><small>Daily, monthly, and yearly views</small></article>
+        </div>
       </div>
     </section>
 
-    <h2>Built for everyday business</h2>
-
-    <div class="features">
-
-      <div class="card">
-        <h3>Profit Calculator</h3>
-        <p>Calculate revenue, costs, profit, margin, VAT, and break-even figures.</p>
+    <section class="section shell" aria-labelledby="features-title">
+      <div class="section-heading">
+        <p class="kicker">One practical workspace</p>
+        <h2 id="features-title">The essentials, without the clutter.</h2>
+        <p>Designed for everyday business decisions—from pricing a product to understanding a reporting period.</p>
       </div>
-
-      <div class="card">
-        <h3>Orders</h3>
-        <p>Organize customer orders and follow their progress.</p>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="icon" aria-hidden="true">↗</span><h3>Profit calculations</h3><p>Work through costs, selling prices, quantities, VAT, profit, margins, and break-even figures.</p></article>
+        <article class="feature-card"><span class="icon" aria-hidden="true">✓</span><h3>Order management</h3><p>Keep customer-entered order details organized and follow each order through its status.</p></article>
+        <article class="feature-card"><span class="icon" aria-hidden="true">▦</span><h3>Inventory</h3><p>Track stock, low-stock thresholds, deductions, reversals, corrections, and movement history.</p></article>
+        <article class="feature-card"><span class="icon" aria-hidden="true">⌁</span><h3>Business reports</h3><p>Review performance by day, month, or year while keeping different currencies separate.</p></article>
+        <article class="feature-card"><span class="icon" aria-hidden="true">%</span><h3>VAT and currencies</h3><p>Record the VAT and currency information relevant to each calculation without mixing historical values.</p></article>
+        <article class="feature-card"><span class="icon" aria-hidden="true">⇧</span><h3>PDF and CSV exports</h3><p>Create portable reports and data files that you choose where and with whom to share.</p></article>
       </div>
+    </section>
 
-      <div class="card">
-        <h3>Inventory</h3>
-        <p>Track stock quantities, deductions, reversals, and inventory history.</p>
+    <section class="section shell">
+      <div class="privacy-panel">
+        <div>
+          <p class="kicker">Private by design</p>
+          <h2>Your business data stays yours.</h2>
+          <p>ProfitWise has no separate account system and no developer-owned backend for your business records. Data is stored locally and can sync between your Apple devices through your private iCloud/CloudKit account.</p>
+        </div>
+        <ul class="check-list">
+          <li>No advertising</li>
+          <li>No cross-app tracking</li>
+          <li>No sale of user data</li>
+          <li>No analytics or website cookies</li>
+        </ul>
       </div>
+    </section>
 
-      <div class="card">
-        <h3>Reports</h3>
-        <p>Review your business performance with organized reports and exports.</p>
+    <section class="section shell compact-section">
+      <div class="cta-panel">
+        <div><p class="kicker">Need a hand?</p><h2>Find clear answers.</h2></div>
+        <a class="button button-primary" href="support.html">Visit Support</a>
       </div>
+    </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="footer-wrap">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">P</span><span>ProfitWise</span></a><p>A focused utility for better business decisions.</p></div>
+      <nav aria-label="Footer navigation"><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="terms.html">Terms of Use</a></nav>
+      <p class="copyright">© 2026 ProfitWise. All rights reserved.</p>
     </div>
-
-    <h2>Private iCloud Sync</h2>
-
-    <p>
-      ProfitWise can securely synchronize supported app data across your
-      Apple devices using your private iCloud account.
-    </p>
-
-    <footer>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="support.html">Support</a>
-      <a href="terms.html">Terms</a>
-
-      <p>© 2026 ProfitWise. All rights reserved.</p>
-    </footer>
-
-  </div>
-
+  </footer>
 </body>
 </html>
