@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#0b1118">
+  <meta name="theme-color" content="#000000">
   <meta name="description" content="ProfitWise is a private business utility for profit calculations, orders, inventory, reports, VAT, currencies, and exports.">
   <title>ProfitWise — Know your numbers</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="redesign.css">
 </head>
-<body>
+<body class="pw-home">
   <header class="site-header">
     <div class="nav-wrap">
       <a class="brand" href="index.html" aria-label="ProfitWise home">
@@ -27,14 +28,14 @@
 
   <main class="landing-page">
     <section class="hero shell">
-      <div class="hero-grid">
-        <div class="hero-copy">
+      <div class="hero-grid pw-hero-grid">
+        <div class="hero-copy pw-hero-copy">
           <div class="eyebrow"><span class="status-dot"></span> Private business utility</div>
-          <h1>Know what’s really driving profit.</h1>
+          <h1>Know what’s really driving <span class="accent-word">profit.</span></h1>
           <p class="hero-copy-text">ProfitWise keeps your profit calculations, orders, inventory, reports, VAT, currencies, and exports together in one private, app-like workspace built for daily decisions.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#app">Get ProfitWise</a>
-            <a class="button button-secondary" href="privacy.html">Privacy-first</a>
+            <a class="button button-primary" href="https://apps.apple.com/us/app/profitwise/id6801985187" target="_blank" rel="noopener">Get ProfitWise</a>
+            <a class="button button-secondary" href="#experience">Explore the app</a>
           </div>
           <ul class="trust-row" aria-label="Key ProfitWise benefits">
             <li>Profit tracking</li>
@@ -44,240 +45,71 @@
           </ul>
         </div>
 
-        <div class="hero-visual" id="app" aria-label="ProfitWise app interface preview">
-          <div class="ambient-glow glow-one"></div>
-          <div class="ambient-glow glow-two"></div>
-
-          <div class="phone-frame phone-main">
-            <div class="phone-notch" aria-hidden="true"></div>
-            <div class="phone-screen">
-              <div class="status-row">
-                <span>9:41</span>
-                <div aria-hidden="true">
-                  <span class="signal-icons">◔◔◔</span>
-                </div>
-              </div>
-
-              <header class="screen-header">
-                <span>Overview</span>
-                <span class="pill">Today</span>
-              </header>
-
-              <div class="profit-summary">
-                <div>
-                  <small>Net profit</small>
-                  <strong>$24.9k</strong>
-                </div>
-                <span class="delta up">+18.4%</span>
-              </div>
-
-              <div class="mini-chart" aria-hidden="true">
-                <span style="height: 32%"></span>
-                <span style="height: 52%"></span>
-                <span style="height: 48%"></span>
-                <span style="height: 68%"></span>
-                <span style="height: 82%"></span>
-                <span style="height: 74%"></span>
-                <span style="height: 100%"></span>
-              </div>
-
-              <div class="summary-grid">
-                <article>
-                  <label>Sales</label>
-                  <strong>$67.2k</strong>
-                </article>
-                <article>
-                  <label>Costs</label>
-                  <strong>$42.3k</strong>
-                </article>
-              </div>
-
-              <div class="list-card">
-                <div class="list-row">
-                  <span>Inventory</span>
-                  <strong>278</strong>
-                </div>
-                <div class="list-row muted-row">
-                  <span>Orders</span>
-                  <strong>49</strong>
-                </div>
-                <div class="list-row muted-row">
-                  <span>Reports</span>
-                  <strong>12</strong>
-                </div>
-              </div>
-
-              <nav class="phone-tabbar" aria-label="Phone navigation">
-                <span class="active">Overview</span>
-                <span>Orders</span>
-                <span>Stock</span>
-                <span>Reports</span>
-              </nav>
+        <div class="hero-visual pw-hero-visual" id="app" aria-label="ProfitWise app interface preview">
+          <div class="green-halo" aria-hidden="true"></div>
+          <div class="device-shell hero-device">
+            <div class="device-bezel">
+              <img class="device-shot" src="assets/screens/home.jpg" alt="ProfitWise home screen showing Profit Calculator, Order Management, Inventory, Reports, and Settings">
             </div>
           </div>
-
-          <div class="floating-card floating-card-top">
-            <span class="mini-label">Margin</span>
-            <strong>34.8%</strong>
-          </div>
-
-          <div class="floating-card floating-card-bottom">
-            <span class="mini-label">Stock health</span>
-            <strong>92% on track</strong>
-          </div>
+          <div class="hero-badge hero-badge-one"><span>Built for business</span><strong>One focused workspace</strong></div>
+          <div class="hero-badge hero-badge-two"><span>Private by design</span><strong>iCloud sync</strong></div>
         </div>
       </div>
     </section>
 
-    <section class="story-section shell" aria-labelledby="story-title">
+    <section class="story-section shell" id="experience" aria-labelledby="story-title">
       <div class="section-heading story-heading">
         <p class="kicker">Built for daily decisions</p>
         <h2 id="story-title">From order to outcome, the workflow stays clear.</h2>
+        <p>Scroll through the core ProfitWise workflow and see the real app interface change with each part of your business.</p>
       </div>
 
-      <div class="story-layout">
-        <div class="story-copy">
-          <article class="story-item is-active" data-screen="overview">
+      <div class="story-layout pw-story-layout">
+        <div class="story-copy pw-story-copy">
+          <article class="story-item is-active" data-screen="overview" tabindex="0">
             <p class="kicker">Profit tracking</p>
             <h3>See the health of the business at a glance.</h3>
             <p>Monitor costs, profit, margins, VAT, and reporting periods without losing track of the broader picture.</p>
           </article>
 
-          <article class="story-item" data-screen="orders">
+          <article class="story-item" data-screen="orders" tabindex="0">
             <p class="kicker">Orders</p>
             <h3>Keep customer work organized from intake to completion.</h3>
             <p>Follow order status, quantities, pricing, and changes in a single flow so nothing slips through the cracks.</p>
           </article>
 
-          <article class="story-item" data-screen="inventory">
+          <article class="story-item" data-screen="inventory" tabindex="0">
             <p class="kicker">Inventory</p>
             <h3>Balance stock with clear movement history.</h3>
             <p>Track low-stock thresholds, deductions, corrections, reversals, and the seasonality behind every change.</p>
           </article>
 
-          <article class="story-item" data-screen="reports">
+          <article class="story-item" data-screen="reports" tabindex="0">
             <p class="kicker">Reports</p>
             <h3>Turn complex data into useful business context.</h3>
             <p>Switch between daily, monthly, and yearly views to understand performance without mixing currencies or periods.</p>
           </article>
         </div>
 
-        <div class="story-visual" aria-live="polite">
-          <div class="story-phone">
-            <div class="story-screen is-active" data-screen="overview">
-              <div class="screen-header compact-header">
-                <span>Profit overview</span>
-                <span class="chip neutral">Q4</span>
-              </div>
-              <div class="stat-row">
-                <div><small>Revenue</small><strong>$89.4k</strong></div>
-                <div><small>Margin</small><strong>31%</strong></div>
-              </div>
-              <div class="bars" aria-hidden="true">
-                <span style="height: 36%"></span>
-                <span style="height: 48%"></span>
-                <span style="height: 58%"></span>
-                <span style="height: 72%"></span>
-                <span style="height: 90%"></span>
-                <span style="height: 68%"></span>
-              </div>
-              <div class="progress-list">
-                <div><label>Costs</label><strong>42.3k</strong></div>
-                <div><label>VAT</label><strong>9.1k</strong></div>
-                <div><label>Net</label><strong>24.9k</strong></div>
-              </div>
-            </div>
-
-            <div class="story-screen" data-screen="orders">
-              <div class="screen-header compact-header">
-                <span>Orders</span>
-                <span class="chip success">24 flagged</span>
-              </div>
-              <div class="order-list">
-                <div class="order-item">
-                  <div>
-                    <strong>ORD-1048</strong>
-                    <small>Pending</small>
-                  </div>
-                  <span>$1,420</span>
-                </div>
-                <div class="order-item">
-                  <div>
-                    <strong>ORD-1051</strong>
-                    <small>Completed</small>
-                  </div>
-                  <span>$860</span>
-                </div>
-                <div class="order-item">
-                  <div>
-                    <strong>ORD-1054</strong>
-                    <small>In progress</small>
-                  </div>
-                  <span>$2,030</span>
-                </div>
-              </div>
-              <div class="mini-timeline">
-                <span class="active"></span>
-                <span></span>
-                <span></span>
-              </div>
-            </div>
-
-            <div class="story-screen" data-screen="inventory">
-              <div class="screen-header compact-header">
-                <span>Inventory</span>
-                <span class="chip warning">Low stock</span>
-              </div>
-              <div class="inventory-list">
-                <div class="stock-item">
-                  <div>
-                    <strong>Clothing set</strong>
-                    <small>12 left</small>
-                  </div>
-                  <span class="signal low">Low</span>
-                </div>
-                <div class="stock-item">
-                  <div>
-                    <strong>Desk lamp</strong>
-                    <small>43 left</small>
-                  </div>
-                  <span class="signal fine">Healthy</span>
-                </div>
-                <div class="stock-item">
-                  <div>
-                    <strong>Audio cable</strong>
-                    <small>5 left</small>
-                  </div>
-                  <span class="signal low">Low</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="story-screen" data-screen="reports">
-              <div class="screen-header compact-header">
-                <span>Reports</span>
-                <span class="chip neutral">Monthly</span>
-              </div>
-              <div class="report-ring">
-                <div class="ring-core">
-                  <strong>82%</strong>
-                  <small>on target</small>
-                </div>
-              </div>
-              <div class="report-row">
-                <span>Sales</span>
-                <strong>$21.2k</strong>
-              </div>
-              <div class="report-row">
-                <span>Costs</span>
-                <strong>$14.8k</strong>
-              </div>
-              <div class="report-row">
-                <span>Profit</span>
-                <strong>$6.4k</strong>
-              </div>
+        <div class="story-visual pw-story-visual" aria-live="polite">
+          <div class="device-shell story-device">
+            <div class="device-bezel">
+              <figure class="story-screen is-active" data-screen="overview">
+                <img class="device-shot" src="assets/screens/profit.jpg" alt="ProfitWise Business Total screen showing profit, VAT, expenses, margin, and break-even revenue">
+              </figure>
+              <figure class="story-screen" data-screen="orders">
+                <img class="device-shot" src="assets/screens/orders.jpg" alt="ProfitWise Add Order screen showing customer, products, quantity, pricing, and order total">
+              </figure>
+              <figure class="story-screen" data-screen="inventory">
+                <img class="device-shot" src="assets/screens/inventory.jpg" alt="ProfitWise Inventory screen showing tracked products and stock status">
+              </figure>
+              <figure class="story-screen" data-screen="reports">
+                <img class="device-shot" src="assets/screens/reports.jpg" alt="ProfitWise Business Reports screen showing report period and business overview figures">
+              </figure>
             </div>
           </div>
+          <div class="screen-label" aria-hidden="true"><span class="screen-label-dot"></span><span id="screen-label-text">Profit tracking</span></div>
         </div>
       </div>
     </section>
@@ -288,7 +120,7 @@
         <h2 id="features-title">The essentials, without the clutter.</h2>
         <p>Designed for everyday business decisions—from pricing a product to understanding a reporting period.</p>
       </div>
-      <div class="feature-grid">
+      <div class="feature-grid pw-feature-grid">
         <article class="feature-card"><span class="icon" aria-hidden="true">↗</span><h3>Profit calculations</h3><p>Work through costs, selling prices, quantities, VAT, profit, margins, and break-even figures.</p></article>
         <article class="feature-card"><span class="icon" aria-hidden="true">✓</span><h3>Order management</h3><p>Keep customer-entered order details organized and follow each order through its status.</p></article>
         <article class="feature-card"><span class="icon" aria-hidden="true">▦</span><h3>Inventory</h3><p>Track stock, low-stock thresholds, deductions, reversals, corrections, and movement history.</p></article>
@@ -299,7 +131,7 @@
     </section>
 
     <section class="section shell">
-      <div class="privacy-panel">
+      <div class="privacy-panel pw-privacy-panel">
         <div>
           <p class="kicker">Private by design</p>
           <h2>Your business data stays yours.</h2>
@@ -315,7 +147,7 @@
     </section>
 
     <section class="section shell compact-section">
-      <div class="cta-panel">
+      <div class="cta-panel pw-cta-panel">
         <div><p class="kicker">Need a hand?</p><h2>Find clear answers.</h2></div>
         <a class="button button-primary" href="support.html">Visit Support</a>
       </div>
