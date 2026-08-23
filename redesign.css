@@ -386,3 +386,108 @@ a:focus-visible { outline-color: var(--pw-green) !important; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .hero-device { animation: none !important; }
 }
+/* === ProfitWise mobile story fix v3 ===
+   Mobile-only refinement:
+   - tiny supporting phone preview in the top-right
+   - no large black backdrop
+   - text readability first
+   - desktop/tablet >760px untouched
+*/
+@media (max-width: 760px) {
+  .pw-story-layout {
+    display: block !important;
+    position: relative !important;
+  }
+
+  .pw-story-copy {
+    position: relative !important;
+    z-index: 2 !important;
+    padding-top: 0 !important;
+  }
+
+  /* Small floating phone preview only — never the main focal point on mobile. */
+  .pw-story-visual {
+    position: sticky !important;
+    top: 112px !important;
+    z-index: 7 !important;
+    width: 82px !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    margin-left: auto !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: transparent !important;
+    pointer-events: none !important;
+    transform: translate(-10px, 18px) !important;
+    align-items: flex-end !important;
+    justify-content: flex-start !important;
+  }
+
+  .story-device {
+    width: 78px !important;
+    min-width: 78px !important;
+    padding: 2px !important;
+    border-radius: 20px !important;
+    border-color: rgba(255,255,255,.10) !important;
+    box-shadow:
+      0 10px 28px rgba(0,0,0,.38),
+      0 0 0 1px rgba(48,209,88,.04) !important;
+    background: #0b0b0c !important;
+  }
+
+  .story-device .device-bezel {
+    border-radius: 17px !important;
+  }
+
+  .pw-home .story-screen .device-shot {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: top center !important;
+    background: #000 !important;
+  }
+
+  .screen-label {
+    display: none !important;
+  }
+
+  /* Give just enough breathing room for the tiny preview without squeezing copy. */
+  .pw-home .story-item {
+    min-height: 64svh !important;
+    padding: 46px 12px 58px 22px !important;
+    opacity: .68 !important;
+    border-left: 2px solid rgba(255,255,255,.08) !important;
+    transform: none !important;
+  }
+
+  .pw-home .story-item.is-active {
+    opacity: 1 !important;
+    border-left-color: var(--pw-green) !important;
+  }
+
+  .pw-home .story-item h3 {
+    max-width: 100% !important;
+    font-size: clamp(1.8rem, 7.6vw, 2.35rem) !important;
+    line-height: 1.04 !important;
+    letter-spacing: -.045em !important;
+  }
+
+  .pw-home .story-item > p:last-child {
+    max-width: 100% !important;
+    font-size: .98rem !important;
+    line-height: 1.55 !important;
+  }
+}
+
+/* On extra-small phones, remove the preview entirely and prioritize copy. */
+@media (max-width: 360px) {
+  .pw-story-visual {
+    display: none !important;
+  }
+
+  .pw-home .story-item {
+    min-height: 58svh !important;
+    padding-right: 8px !important;
+  }
+}
+/* === end ProfitWise mobile story fix v3 === */
