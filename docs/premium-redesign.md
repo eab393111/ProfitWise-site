@@ -68,3 +68,17 @@ Browser verification completed on September 23, 2026 using the Codex in-app brow
 - Below-fold app screenshots use lazy loading and async decoding; hero screenshot retains high fetch priority. Original app captures are unchanged.
 - `script.js`, `demo/index.html`, `styles.css`, `redesign.css`, and `CNAME` have no changes against starting HEAD. Legal pages differ only in header/footer logo image markup.
 - All work is confined to this repository. No production push or merge is part of this task.
+
+## Targeted refinement — 2026-09-23
+
+- Kept the approved composition, headline, typography, screenshot assets, section spacing and content.
+- Replaced the two-row mobile navigation with a 65px single-row header: official logo, Get ProfitWise, and a 44px native disclosure toggle. The four original secondary destinations are unchanged. The menu works without JavaScript; `navigation.js` adds Escape dismissal with focus return, outside-click dismissal and close-on-focus-exit. Focus outlines are explicit.
+- Changed the primary green from #a3e8bf to #59c88d, with #14281d text (7.45:1 contrast). Header CTA uses the same filled treatment; Try Demo stays outlined. Calculator button styling and calculation implementation remain unchanged.
+- Calmed the hero panel with a charcoal-green three-stop gradient and quieter border, retaining its geometry and the real app screenshot. No separate decorative plus/sparkle exists in this branch's hero markup, pseudo-elements or rendered page, so no screenshot content was removed.
+- Rechecked horizontal overflow at 1920, 1440, 1280, 1024, 768, 390 and 320px: none. Mobile header stays single-row at 390 and 320px.
+- Retested all four workflow previews at 768, 390 and 320px: loaded, object-fit contain, centered (zero center offset), frame contained.
+- Verified keyboard menu opening, Tab into links, 2px focus outlines, Escape focus return and automatic close when tabbing out.
+- Calculator regression: defaults net 500.000; selling price 20 with other defaults gives revenue 2,000, gross 1,500, net 1,300, margin 65%, break-even 14. VAT toggle reveals rate and VAT collected 181.818 at 10%, preserving existing behavior.
+- All four App Store links keep https://apps.apple.com/us/app/profitwise/id6801985187 exactly; both Try Demo links and Try Full Demo remain /demo/. Privacy, Support, Terms and demo load; no browser console errors observed.
+- Full homepage review images: `previews/refined-full-desktop-1440.png` (1440×5636) and `previews/refined-full-mobile-390.png` (390×7182). These include navigation through footer, assembled from overlapping native viewport captures because the browser's automatic full-page stitching produced artifacts. Desktop workflow was captured in one consistent state. Earlier previews and verification above are retained; reduced-motion emulation limitation remains.
+- No backend, calculator logic, app code, routes, hosting, analytics, demo files, official logo or screenshot assets changed. `main` remains bca505dff2992ac6d450cb3b1fa663a15c094151. Revision is a separate local commit on design/premium-site-redesign, with no merge or push. Existing untracked .DS_Store and docs/.DS_Store are excluded.
