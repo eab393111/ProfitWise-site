@@ -4,17 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#101312">
   <meta name="description" content="ProfitWise is a private business utility for profit calculations, orders, inventory, reports, VAT, currencies, and exports.">
   <title>ProfitWise — Know your numbers</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="redesign.css?v=9">
+  <link rel="icon" type="image/png" href="assets/brand/profitwise-icon.png">
+  <link rel="stylesheet" href="premium.css?v=1">
 </head>
 <body class="pw-home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <div class="nav-wrap">
       <a class="brand" href="index.html" aria-label="ProfitWise home">
-        <span class="brand-mark" aria-hidden="true">P</span>
+        <img class="brand-icon" src="assets/brand/profitwise-icon.png" width="36" height="36" alt="">
         <span>ProfitWise</span>
       </a>
       <nav class="site-nav" aria-label="Primary navigation">
@@ -23,69 +24,65 @@
         <a href="support.html">Support</a>
         <a href="terms.html">Terms</a>
       </nav>
+      <a class="nav-cta" href="https://apps.apple.com/us/app/profitwise/id6801985187" target="_blank" rel="noopener">Get ProfitWise <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
-  <main class="landing-page">
+  <main class="landing-page" id="main-content" tabindex="-1">
     <section class="hero shell">
       <div class="hero-grid pw-hero-grid">
         <div class="hero-copy pw-hero-copy">
-          <div class="eyebrow"><span class="status-dot"></span> Private business utility</div>
-          <h1>Know what’s really driving <span class="accent-word">profit.</span></h1>
-          <p class="hero-copy-text">Bring profit calculations, orders, inventory, reports, VAT, and exports into one private workspace built for daily decisions.</p>
+          <div class="eyebrow">Clarity for your business</div>
+          <h1>A clearer view.<br>A <span class="accent-word">smarter</span><br>business.</h1>
+          <p class="hero-copy-text">Understand your profit. Stay on top of orders and inventory. Bring the numbers that matter into one private workspace.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="https://apps.apple.com/us/app/profitwise/id6801985187" target="_blank" rel="noopener">Get ProfitWise</a>
             <a class="button button-secondary" href="/demo/">Try Demo</a>
           </div>
-          <ul class="trust-row" aria-label="Key ProfitWise benefits">
-            <li>Profit tracking</li>
-            <li>Orders</li>
-            <li>Inventory</li>
-            <li>Reports</li>
-          </ul>
+          <p class="hero-note">Made for your Apple devices. Private by design.</p>
         </div>
 
         <div class="hero-visual pw-hero-visual" id="app" aria-label="ProfitWise app interface preview">
-          <div class="green-halo" aria-hidden="true"></div>
+          <div class="product-caption"><span>YOUR BUSINESS, AT A GLANCE</span><span aria-hidden="true">01 — 04</span></div>
           <div class="device-shell hero-device">
             <div class="device-bezel">
-              <img class="device-shot" src="assets/screens/home.jpg" alt="ProfitWise home screen showing Profit Calculator, Order Management, Inventory, Reports, and Settings">
+              <img class="device-shot" src="assets/screens/home.jpg" width="720" height="1563" fetchpriority="high" alt="ProfitWise home screen showing Profit Calculator, Order Management, Inventory, Reports, and Settings">
             </div>
           </div>
-          <div class="hero-metric hero-metric-sync" aria-hidden="true"><span class="sync-dot"></span><div><strong>Private iCloud sync</strong><small>Across your Apple devices</small></div></div>
+          <div class="hero-product-note"><span class="sync-dot" aria-hidden="true"></span> Local data. Private iCloud sync.</div>
         </div>
       </div>
     </section>
 
     <section class="story-section shell" id="experience" aria-labelledby="story-title">
       <div class="section-heading story-heading">
-        <p class="kicker">Built for daily decisions</p>
-        <h2 id="story-title">From order to outcome, the workflow stays clear.</h2>
+        <p class="kicker"><span>01 / The workflow</span> Built for daily decisions</p>
+        <h2 id="story-title">Every part of your business.<br><span class="muted-heading">A clearer picture.</span></h2>
         <p>Move from the day’s numbers to the details behind them in one connected workspace.</p>
       </div>
 
       <div class="story-layout pw-story-layout">
         <div class="story-copy pw-story-copy">
           <article class="story-item is-active" data-screen="overview" tabindex="0" role="button" aria-pressed="true">
-            <p class="kicker">Profit tracking</p>
+            <p class="kicker"><span class="step-number">01</span> Profit tracking</p>
             <h3>See the health of the business at a glance.</h3>
             <p>Monitor costs, profit, margins, VAT, and reporting periods without losing track of the broader picture.</p>
           </article>
 
           <article class="story-item" data-screen="orders" tabindex="0" role="button" aria-pressed="false">
-            <p class="kicker">Orders</p>
+            <p class="kicker"><span class="step-number">02</span> Orders</p>
             <h3>Keep customer work organized from intake to completion.</h3>
             <p>Follow order status, quantities, pricing, and changes in a single flow so nothing slips through the cracks.</p>
           </article>
 
           <article class="story-item" data-screen="inventory" tabindex="0" role="button" aria-pressed="false">
-            <p class="kicker">Inventory</p>
+            <p class="kicker"><span class="step-number">03</span> Inventory</p>
             <h3>Balance stock with clear movement history.</h3>
             <p>Track low-stock thresholds, deductions, corrections, reversals, and the seasonality behind every change.</p>
           </article>
 
           <article class="story-item" data-screen="reports" tabindex="0" role="button" aria-pressed="false">
-            <p class="kicker">Reports</p>
+            <p class="kicker"><span class="step-number">04</span> Reports</p>
             <h3>Turn complex data into useful business context.</h3>
             <p>Switch between daily, monthly, and yearly views to understand performance without mixing currencies or periods.</p>
           </article>
@@ -95,16 +92,16 @@
           <div class="device-shell story-device">
             <div class="device-bezel">
               <figure class="story-screen is-active" data-screen="overview">
-                <img class="device-shot" src="assets/screens/profit.jpg" alt="ProfitWise Business Total screen showing profit, VAT, expenses, margin, and break-even revenue">
+                <img class="device-shot" src="assets/screens/profit.jpg" width="1260" height="2736" loading="lazy" decoding="async" alt="ProfitWise Business Total screen showing profit, VAT, expenses, margin, and break-even revenue">
               </figure>
               <figure class="story-screen" data-screen="orders">
-                <img class="device-shot" src="assets/screens/orders.jpg" alt="ProfitWise Add Order screen showing customer, products, quantity, pricing, and order total">
+                <img class="device-shot" src="assets/screens/orders.jpg" width="1260" height="2736" loading="lazy" decoding="async" alt="ProfitWise Order Management screen showing orders, revenue, pending orders, and the order list">
               </figure>
               <figure class="story-screen" data-screen="inventory">
-                <img class="device-shot" src="assets/screens/inventory.jpg" alt="ProfitWise Inventory screen showing tracked products and stock status">
+                <img class="device-shot" src="assets/screens/inventory.jpg" width="720" height="1563" loading="lazy" decoding="async" alt="ProfitWise Inventory screen showing tracked products and stock status">
               </figure>
               <figure class="story-screen" data-screen="reports">
-                <img class="device-shot" src="assets/screens/reports.jpg" alt="ProfitWise Business Reports screen showing report period and business overview figures">
+                <img class="device-shot" src="assets/screens/reports.jpg" width="720" height="1563" loading="lazy" decoding="async" alt="ProfitWise Business Reports screen showing report period and business overview figures">
               </figure>
             </div>
           </div>
@@ -115,8 +112,8 @@
 
     <section class="section calculator-section shell" id="calculator-section" aria-labelledby="calculator-title">
       <div class="calculator-heading">
-        <p class="calculator-kicker">Try ProfitWise in 30 seconds</p>
-        <h2 id="calculator-title">See your profit before opening the app.</h2>
+        <p class="kicker"><span>02 / Try the numbers</span> Interactive preview</p>
+        <h2 id="calculator-title">A few numbers.<br><span class="muted-heading">A better perspective.</span></h2>
         <p>Adjust a few numbers and see how ProfitWise turns everyday business data into clear profit insights.</p>
       </div>
 
@@ -159,18 +156,17 @@
 
     <section class="section shell" aria-labelledby="features-title">
       <div class="section-heading">
-        <p class="kicker">One practical workspace</p>
-        <h2 id="features-title">The essentials, without the clutter.</h2>
+        <p class="kicker"><span>03 / The essentials</span> One practical workspace</p>
+        <h2 id="features-title">Built around the details.<br><span class="muted-heading">Designed for the bigger picture.</span></h2>
         <p>Designed for everyday business decisions—from pricing a product to understanding a reporting period.</p>
       </div>
       <div class="feature-grid pw-feature-grid">
         <article class="feature-card feature-card-profit">
           <div class="feature-copy"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V9m6 10V5m6 14v-7m4 7H2"/></svg></span><h3>Profit calculations</h3><p>See costs, selling price, VAT, margin, and break-even figures together—without losing the full business picture.</p></div>
-          <div class="profit-visual" aria-hidden="true"><span>Business total</span><strong>726.364 <small>BHD</small></strong><div class="metric-line"><i></i><b>35.67% margin</b></div><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
         </article>
         <article class="feature-card feature-card-report">
           <div class="feature-copy"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V10m5 9V5m6 14v-7m5 7V8"/></svg></span><h3>Business reports</h3><p>Compare performance by day, month, or year while keeping currencies and periods clear.</p></div>
-          <div class="ui-crop report-crop" aria-hidden="true"><img src="assets/screens/reports.jpg" alt=""></div>
+          <figure class="report-preview"><img src="assets/screens/reports.jpg" width="720" height="1563" loading="lazy" decoding="async" alt="The real ProfitWise Business Reports screen, with daily, monthly and yearly views"><figcaption>Business Reports · ProfitWise for iPhone</figcaption></figure>
         </article>
         <article class="feature-card feature-card-compact"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 7h12M6 12h12M6 17h8M4 4h16v16H4z"/></svg></span><h3>Order management</h3><p>Keep customer details, quantities, pricing, and status in one flow.</p></article>
         <article class="feature-card feature-card-compact"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m4 8 8-4 8 4-8 4-8-4Zm0 0v8l8 4 8-4V8M12 12v8"/></svg></span><h3>Inventory</h3><p>Track stock levels, corrections, reversals, and movement history.</p></article>
@@ -182,11 +178,11 @@
     <section class="section shell">
       <div class="privacy-panel pw-privacy-panel">
         <div class="privacy-copy">
-          <p class="kicker">Private by design</p>
-          <h2>Your business data stays yours.</h2>
+          <p class="kicker"><span>04 / Private by design</span></p>
+          <h2>Your business.<br>Your data.<br><span class="muted-heading">Always yours.</span></h2>
           <p>No separate account system. No developer-owned backend for your records. Your data stays local and can sync through your private iCloud account.</p>
         </div>
-        <div class="privacy-sync" aria-label="ProfitWise data can sync privately between your Apple devices through iCloud">
+        <div class="privacy-sync" role="img" aria-label="ProfitWise data can sync privately between your Apple devices through your private iCloud account">
           <span class="sync-device"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M10 18h4"/></svg><small>iPhone</small></span>
           <span class="sync-path" aria-hidden="true"><i></i></span>
           <span class="sync-cloud"><svg viewBox="0 0 32 24" aria-hidden="true"><path d="M8 20h16a6 6 0 0 0 .8-11.95A9 9 0 0 0 7.1 9.5 5.3 5.3 0 0 0 8 20Z"/></svg><strong>iCloud</strong><small>Your private account</small></span>
@@ -204,18 +200,19 @@
 
     <section class="section shell compact-section">
       <div class="cta-panel pw-cta-panel">
-        <div class="cta-copy"><p class="kicker">Make every number useful</p><h2>Know your business with confidence.</h2><p>See the complete workflow in the demo, or get ProfitWise from the App Store.</p><a class="support-link" href="support.html">Need help? Visit Support <span aria-hidden="true">→</span></a></div>
+        <div class="cta-copy"><img class="closing-icon" src="assets/brand/profitwise-icon.png" width="64" height="64" loading="lazy" alt=""><p class="kicker">Make every number useful</p><h2>Your next decision.<br><span class="accent-word">A little clearer.</span></h2><p>Get to know your business with ProfitWise.</p></div>
         <div class="cta-actions">
           <a class="button button-primary" href="https://apps.apple.com/us/app/profitwise/id6801985187" target="_blank" rel="noopener">Get ProfitWise</a>
           <a class="button button-secondary" href="/demo/">Try Demo</a>
         </div>
+        <a class="support-link" href="support.html">Need a hand? Visit Support <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-wrap">
-      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">P</span><span>ProfitWise</span></a><p>A focused utility for better business decisions.</p></div>
+      <div><a class="brand footer-brand" href="index.html"><img class="brand-icon" src="assets/brand/profitwise-icon.png" width="36" height="36" alt=""><span>ProfitWise</span></a><p>A focused utility for better business decisions.</p></div>
       <nav aria-label="Footer navigation"><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="terms.html">Terms of Use</a></nav>
       <p class="copyright">© 2026 ProfitWise. All rights reserved.</p>
     </div>
